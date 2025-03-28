@@ -23,6 +23,7 @@ internal class Program
 
         // Create the solver.
         CpSolver solver = new CpSolver();
+        solver.StringParameters = "enumerate_all_solutions:true";
 
         // Create a list to store all solutions.
         List<(int a, int b, long profit)> solutions = new List<(int a, int b, long profit)>();
@@ -31,7 +32,7 @@ internal class Program
         SolutionPrinter cb = new SolutionPrinter(a, b, profit, solutions);
 
         // Search for all solutions.
-        solver.Solve(model, cb);
+        solver.SolveWithSolutionCallback(model, cb);
 
         // Output all feasible solutions.
         Console.WriteLine("All feasible solutions:");

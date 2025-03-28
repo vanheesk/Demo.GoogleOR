@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tutorial03.OptimizationProb
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tutorial03.OptimizationProblems.Feasible", "Tutorial03.OptimizationProblems.Feasible\Tutorial03.OptimizationProblems.Feasible.csproj", "{A65B68D4-AF67-425F-B2ED-71E87E50E27E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tutorial04.Scheduling", "Tutorial04.Scheduling\Tutorial04.Scheduling.csproj", "{660ABD64-613D-48AC-B851-91C3B06D21EC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -35,6 +37,10 @@ Global
 		{A65B68D4-AF67-425F-B2ED-71E87E50E27E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A65B68D4-AF67-425F-B2ED-71E87E50E27E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A65B68D4-AF67-425F-B2ED-71E87E50E27E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{660ABD64-613D-48AC-B851-91C3B06D21EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{660ABD64-613D-48AC-B851-91C3B06D21EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{660ABD64-613D-48AC-B851-91C3B06D21EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{660ABD64-613D-48AC-B851-91C3B06D21EC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -44,6 +50,7 @@ Global
 		{61E735C8-14CC-4B40-8D82-A52DB6A4CF18} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{DC8EE8C3-E422-4D9D-9CB4-BC62990BF440} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{A65B68D4-AF67-425F-B2ED-71E87E50E27E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{660ABD64-613D-48AC-B851-91C3B06D21EC} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {3AD7A90F-25F3-4B93-8502-8F204B22597A}
